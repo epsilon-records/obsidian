@@ -1,6 +1,6 @@
 // Obsidian 3.0 — the effects section: reverb (8-line feedback delay network), stereo delay with
 // feedback filters, chorus (single or double), phaser / flanger, drive and compressor.
-// Clean-room implementations of generic, textbook techniques. License: MITNC-1.0.
+// Clean-room implementations of generic, textbook techniques. License: MIT.
 #pragma once
 #include <algorithm>
 #include <cmath>

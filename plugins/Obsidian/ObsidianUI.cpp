@@ -1,4 +1,4 @@
-// Obsidian — custom vector UI (DPF/NanoVG). Original design. License: MITNC-1.0.
+// Obsidian — custom vector UI (DPF/NanoVG). Original design. License: MIT.
 #include "DistrhoUI.hpp"
 #include "ObsidianPlugin.hpp"
 #include "UserPresets.hpp"

@@ -1,4 +1,4 @@
-// Factory presets (each lists only what it changes from the engine defaults). License: MITNC-1.0.
+// Factory presets (each lists only what it changes from the engine defaults). License: MIT.
 // Engine defaults include six slots: Key -> F1 Freq, Env 1 -> F1 Freq, LFO 1 -> both osc pitches
 // (amount 0) and Mod Wheel -> those two amounts, i.e. the mod wheel adds vibrato.
 #pragma once
