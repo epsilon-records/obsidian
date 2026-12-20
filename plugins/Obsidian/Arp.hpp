@@ -1,7 +1,7 @@
 // Obsidian 3.0 — arpeggiator: note order, octave range, free or tempo-synced rate with a rate offset,
 // groove (every second note pushed or pulled), note length up to legato, latch, retrigger.
 // The engine feeds it the keys and calls tick() every sample; tick() returns note on / off events.
-// License: MIT.
+// License: MITNC-1.0.
 #pragma once
 #include <algorithm>
 #include <cmath>
