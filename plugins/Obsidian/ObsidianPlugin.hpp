@@ -1,5 +1,5 @@
 // Obsidian — DPF plugin wrapper: parameters, programs, MIDI, MIDI learn, host transport, latency (HQ),
-// and direct access for the UI. License: MIT.
+// and direct access for the UI. License: MITNC-1.0.
 #pragma once
 #include "DistrhoPlugin.hpp"
 #include "ParamDefs.hpp"
@@ -28,7 +28,7 @@ protected:
     }
     const char* getMaker() const override { return "Epsilon Audio"; }
     const char* getHomePage() const override { return "https://epsilonrecords.com"; }
-    const char* getLicense() const override { return "MIT"; }
+    const char* getLicense() const override { return "LicenseRef-MITNC-1.0"; }
     uint32_t getVersion() const override { return d_version(3, 1, 0); }
 
     void initParameter(uint32_t i, Parameter& prm) override {

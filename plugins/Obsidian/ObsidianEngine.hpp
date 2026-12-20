@@ -8,7 +8,7 @@
 // sample for sample as before.
 // Clean-room implementation from public, generic techniques: PolyBLEP oscillators, cascaded TPT
 // state-variable filters (Zavalishin) with per-style nonlinearities, one-pole envelope segments.
-// No third-party product code, assets or disassembly were used. License: MIT (see LICENSE).
+// No third-party product code, assets or disassembly were used. License: MITNC-1.0 (see LICENSE).
 
 #pragma once
 #include <cmath>
