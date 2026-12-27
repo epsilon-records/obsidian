@@ -1,5 +1,7 @@
 # Obsidian
 
+[![build](https://github.com/epsilon-records/obsidian/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/epsilon-records/obsidian/actions/workflows/build.yml) [![Latest release](https://img.shields.io/github/v/release/epsilon-records/obsidian)](https://github.com/epsilon-records/obsidian/releases/latest) [![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue)](LICENSE)
+
 **A polyphonic four-oscillator, four-filter synthesizer plugin with effects and an arpeggiator, for macOS, Windows and Linux (VST3 · AU · CLAP · VST2).**
 
 Part of **[Epsilon Audio](https://github.com/natehouk/epsilon-plugins)**, a family of free plugins: Monolith, Caldera, Obsidian, Strata, Basalt, Gneiss, Mica, Flint, Granite, Magma, Schist, Slate, Talc, Geode and Malachite.
